@@ -51,6 +51,10 @@
   <img src="https://i.imgur.com/LyHic3i.gif" alt="">
 </p>
 
+<a href="https://github.com/Luckycia404/KANGO-ANDROID-UPDATES/releases/latest/download/app-arm64-v8a-release.apk">
+  <img src="https://img.shields.io/badge/⬇%20DOWNLOAD-KANGO%20ANDROID-16a34a?style=for-the-badge" alt="Download KANGO Android">
+</a>
+
 ## ✨ Features
 
 - WhatsApp linked-device connection using a pairing code or session ID.
